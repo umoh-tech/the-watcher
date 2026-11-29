@@ -80,6 +80,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .module,.step,.plan{transition:background .2s,box-shadow .25s,border-color .25s,transform .25s}
 .module:hover,.step:hover,.plan:hover{box-shadow:var(--card-shadow-hover);border-color:var(--line3)!important}
 @media(prefers-reduced-motion:no-preference){.module:hover,.step:hover,.plan:hover{transform:translateY(-3px)}}
+.billing{display:inline-flex;border:1px solid var(--line2);margin:28px 0 20px}
+.billing button{background:none;border:0;border-right:1px solid var(--line2);padding:11px 20px;color:var(--text3);font:12px 'DM Mono',monospace;cursor:pointer}
+.billing button:last-child{border-right:0}.billing button.on{background:var(--text);color:#050505}
+.billing em{font-style:normal;color:var(--accent-ink);margin-left:8px}.billing button.on em{color:#3d6a0a}
+.plan .save{font-size:12px;color:var(--accent-ink);margin:-4px 0 4px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -223,8 +228,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 </div></section>
 <section class="pricing" id="pricing"><div class="wrap">
  <div class="pricebox"><div class="priceintro"><div class="kicker">04 / FLEXIBLE PROTECTION</div><h2>Start free for 7 days.</h2><p>Every new group owner gets 7 days of full protection, free. No payment details needed. After that, pick the plan that fits your community.</p><a class="btn btn-outline" href="https://t.me/ImposterGaurd_Bot" target="_blank" rel="noopener">Start your free trial ↗</a></div><div class="price-details"><h3>What the trial includes</h3><ul><li>Every Premium feature, all four modules</li><li>Up to 10 groups and 10 protected names</li><li>Impersonation scans every 3 days, plus a Scan button</li><li>Your settings are kept if you stop</li></ul><p class="note">After the trial, choose Basic, Standard or Premium below.</p></div></div>
- <div class="plans" aria-label="Plans and pricing"><div class="plan"><h3>Basic</h3><div class="ptag">Solid core protection</div><div class="amt">$9<span>/ month</span></div><ul><li>1 group and 2 protected names</li><li>Suspicious link alerts, plus auto-delete for them</li><li>Lookalike new-member alerts</li><li>5 banned phrases and 5 allowed links</li><li>Warnings if the bot is removed or loses its rights</li></ul><a class="btn btn-outline" href="https://t.me/ImposterGaurd_Bot" target="_blank" rel="noopener">Start your free trial ↗</a></div><div class="plan"><h3>Standard</h3><div class="ptag">Full cleanup</div><div class="amt">$15<span>/ month</span></div><ul><li>Everything in Basic</li><li>3 groups and 5 protected names</li><li>Scans every 3 days</li><li>Block all links</li><li>Anti-flood, block forwards, and hide join/leave notices</li><li>20 banned phrases and 20 allowed links</li></ul><a class="btn btn-outline" href="https://t.me/ImposterGaurd_Bot" target="_blank" rel="noopener">Start your free trial ↗</a></div><div class="plan"><h3>Premium</h3><div class="ptag">Maximum protection</div><div class="amt">$19<span>/ month</span></div><ul><li>Everything in Standard</li><li>10 groups and 10 protected names</li><li>Scans every day</li><li>New-member lockdown, which blocks links and @mentions from newcomers</li><li>50 banned phrases and 50 allowed links</li><li>Priority support</li><li>First access to new features, like weekly summaries and join verification</li></ul><a class="btn btn-outline" href="https://t.me/ImposterGaurd_Bot" target="_blank" rel="noopener">Start your free trial ↗</a></div></div>
- <p class="plans-note">Plans are billed monthly and paid inside the Telegram bot, with Telegram Stars or by card, bank transfer or USSD. There is no free plan after the trial, and your settings are always kept if your access ends.</p>
+ <div class="billing" id="billing" role="group" aria-label="Billing period"><button type="button" class="on" data-p="m" aria-pressed="true">Monthly</button><button type="button" data-p="y" aria-pressed="false">Yearly<em>save up to $15</em></button></div>
+ <div class="plans" aria-label="Plans and pricing"><div class="plan"><h3>Basic</h3><div class="ptag">Solid core protection</div><div class="amt" data-m="$9" data-y="$100">$9<span>/ month</span></div><div class="save" hidden>Save $8 compared with 12 months ($108). About $8.33 a month.</div><ul><li>1 group and 2 protected names</li><li>Suspicious link alerts, plus auto-delete for them</li><li>Lookalike new-member alerts</li><li>5 banned phrases and 5 allowed links</li><li>Warnings if the bot is removed or loses its rights</li></ul><a class="btn btn-outline" href="https://t.me/ImposterGaurd_Bot" target="_blank" rel="noopener">Start your free trial ↗</a></div><div class="plan"><h3>Standard</h3><div class="ptag">Full cleanup</div><div class="amt" data-m="$15" data-y="$165">$15<span>/ month</span></div><div class="save" hidden>Save $15 compared with 12 months ($180). About $13.75 a month.</div><ul><li>Everything in Basic</li><li>3 groups and 5 protected names</li><li>Scans every 3 days</li><li>Block all links</li><li>Anti-flood, block forwards, and hide join/leave notices</li><li>20 banned phrases and 20 allowed links</li></ul><a class="btn btn-outline" href="https://t.me/ImposterGaurd_Bot" target="_blank" rel="noopener">Start your free trial ↗</a></div><div class="plan"><h3>Premium</h3><div class="ptag">Maximum protection</div><div class="amt" data-m="$19" data-y="$220">$19<span>/ month</span></div><div class="save" hidden>Save $8 compared with 12 months ($228). About $18.33 a month.</div><ul><li>Everything in Standard</li><li>10 groups and 10 protected names</li><li>Scans every day</li><li>New-member lockdown, which blocks links and @mentions from newcomers</li><li>50 banned phrases and 50 allowed links</li><li>Priority support</li><li>First access to new features, like weekly summaries and join verification</li></ul><a class="btn btn-outline" href="https://t.me/ImposterGaurd_Bot" target="_blank" rel="noopener">Start your free trial ↗</a></div></div>
+ <p class="plans-note">Pay monthly or for a whole year. Payment happens inside the Telegram bot, with Telegram Stars or by card, bank transfer or USSD. Yearly plans are a single payment with no automatic renewal; automatic monthly renewal is available with Stars. There is no free plan after the trial, and your settings are always kept if your access ends.</p>
 </div></section>
 <section id="faq"><div class="wrap faq">
  <div class="kicker">05 / GOOD TO KNOW</div><h2 style="font-size:clamp(34px,5vw,54px);letter-spacing:-.06em;line-height:1.05;margin:15px 0 30px">Questions, answered.</h2>
@@ -235,8 +241,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
  <details><summary>How often does it look for fakes?</summary><p>Standard scans automatically every three days and Premium every day, and you can also tap the scan button yourself once per scan period. Basic does not include scans, but it still alerts you when a lookalike joins your group. You are only told about each fake once.</p></details>
  <details><summary>Does it protect channels?</summary><p>Only admins can post in a channel, so spam appears in its linked discussion group, where comments live. Register that group and every comment is covered.</p></details>
  <details><summary>What happens when the trial ends?</summary><p>Protection switches off and your settings are kept. You get a reminder two days before, and a message in the bot with the plans so you can subscribe and switch it back on. Your settings stay saved if you move between plans.</p></details>
- <details><summary>How much does it cost?</summary><p>After the 7-day free trial, Basic is $9 a month, Standard is $15 a month and Premium is $19 a month. There is no free plan after the trial. Card and bank payments are charged in naira.</p></details>
- <details><summary>How do I pay?</summary><p>Inside the Telegram bot. Pick a plan, then choose Telegram Stars, either as an auto-renewing monthly subscription or a single 30-day payment, or pay by card, bank transfer or USSD on Paystack&rsquo;s secure page. Card and bank payments are a single payment for 30 days, and you get a reminder before it ends.</p></details>
+ <details><summary>How much does it cost?</summary><p>After the 7-day free trial, Basic is $9 a month, Standard is $15 a month and Premium is $19 a month. Paying for a year costs $100, $165 and $220, which saves you $8, $15 and $8 compared with twelve months. There is no free plan after the trial. Card and bank payments are charged in naira.</p></details>
+ <details><summary>How do I pay?</summary><p>Inside the Telegram bot. Pick a plan, then choose Telegram Stars, either as an auto-renewing monthly subscription or a single 30-day payment, or pay by card, bank transfer or USSD on Paystack&rsquo;s secure page. Each payment covers 30 days, or a full year if you choose a yearly plan, and you get a reminder before it ends. Automatic monthly renewal is available when you pay with Stars.</p></details>
  <details><summary>What does it store about my group?</summary><p>Your settings, protected names and group ID, plus member join times for 14 days if you use the new-member lockdown. It does not keep a copy of your chat history.</p></details>
 </div></section>
 <section class="cta" id="get-started"><div class="wrap"><div class="eyebrow" style="justify-content:center"><span class="dot"></span> THE NEXT LAYER OF COMMUNITY SECURITY</div><h2>Don’t wait for a threat to find you.</h2><p>Give your Telegram community a clearer view of its risks, with 7 days to try it free.</p><a class="btn" href="https://t.me/ImposterGaurd_Bot" target="_blank" rel="noopener">Start your free trial on Telegram ↗</a></div></section>
@@ -245,6 +251,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <div class="wrap footnote">Detection is automatic and not perfect. The Watcher can miss threats or flag harmless messages. Support: [YOUR SUPPORT USERNAME] on Telegram.</div></footer>
 <script>
 const style=document.createElement('style');style.textContent='@media(max-width:650px){.navlinks.mobile-open{display:flex;position:absolute;top:70px;left:0;right:0;z-index:20;background:var(--bg3);padding:22px 24px;flex-direction:column;gap:20px;border-bottom:1px solid var(--line2)}}';document.head.appendChild(style);
+</script>
+<script>
+(function () {
+  var box = document.getElementById('billing'); if (!box) return;
+  var amts = document.querySelectorAll('.plan .amt'), saves = document.querySelectorAll('.plan .save');
+  box.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var yearly = b.getAttribute('data-p') === 'y';
+    box.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    amts.forEach(function (a) { a.firstChild.nodeValue = yearly ? a.getAttribute('data-y') : a.getAttribute('data-m'); a.querySelector('span').textContent = yearly ? '/ year' : '/ month'; });
+    saves.forEach(function (n) { n.hidden = !yearly; });
+  });
+})();
 </script>
 <script>
 /* Visitor counter. Sends ONE anonymous page view to your dashboard: no cookies, no tracking across sites, and the
@@ -264,3 +283,4 @@ const style=document.createElement('style');style.textContent='@media(max-width:
 </script>
 </body>
 </html>
+
