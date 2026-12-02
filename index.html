@@ -86,6 +86,31 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .billing em{font-style:normal;color:var(--accent-ink);margin-left:8px}.billing button.on em{color:#3d6a0a}
 .plan .save{font-size:12px;color:var(--accent-ink);margin:-4px 0 4px;line-height:1.5}
 .plan .btn+.btn{margin-top:10px}
+
+/* Terms of Service and Privacy Policy: shown in a panel over the page when the address ends in #terms or #privacy */
+html.lg-open{overflow:hidden}
+.lg{position:fixed;inset:0;z-index:1000;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}.lg[hidden]{display:none}
+.lg-bar{position:sticky;top:0;z-index:2;background:rgba(5,5,5,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lg-bar-in{max-width:880px;margin:0 auto;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.lg-brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.16em;font-size:13px;color:var(--text)}
+.lg-mark{width:26px;height:26px;border:1px solid var(--line2);border-radius:50%;display:grid;place-items:center}.lg-mark:after{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px #d9ff7070}
+.lg-nav{display:flex;gap:18px;align-items:center;font-size:13px;flex-wrap:wrap}.lg-nav a{color:var(--text4);text-decoration:none}.lg-nav a.on,.lg-nav a:hover{color:var(--text)}
+.lg-close{background:none;border:1px solid var(--line2);color:var(--text);padding:8px 14px;font:12px 'DM Mono',monospace;cursor:pointer}.lg-close:hover{border-color:var(--accent)}
+.lg-doc{max-width:880px;margin:0 auto;padding:48px 24px 90px;color:var(--text2);font-size:16px;line-height:1.75;text-align:left}
+.lg-doc a{color:var(--accent);text-underline-offset:3px}.lg-doc a:hover{color:#fff}
+.lg-kicker{font:11px 'DM Mono',monospace;letter-spacing:.16em;color:var(--text4);text-transform:uppercase}
+.lg-doc h1{font-size:clamp(32px,6vw,52px);line-height:1.05;letter-spacing:-.05em;margin:14px 0 10px;color:var(--text)}
+.lg-meta{font:12px 'DM Mono',monospace;color:var(--text4);margin:0 0 28px}
+.lg-doc .short{border:1px solid var(--line2);background:var(--panel-hi);padding:22px 24px;margin:0 0 36px}.lg-doc .short b{color:var(--text)}.lg-doc .short ul{margin:10px 0 0;padding-left:20px}.lg-doc .short li{margin:6px 0}
+.lg-doc h2{font-size:21px;letter-spacing:-.03em;color:var(--text);margin:42px 0 10px;scroll-margin-top:90px}
+.lg-doc p{margin:0 0 14px}.lg-doc ul{margin:0 0 16px;padding-left:22px}.lg-doc li{margin:7px 0}.lg-doc b{color:var(--text)}
+.lg-toc{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin:0 0 6px;columns:2;column-gap:36px;font-size:14px}
+.lg-toc a{display:block;color:var(--text2);text-decoration:none;padding:3px 0;break-inside:avoid}.lg-toc a:hover{color:var(--accent)}
+.lg-doc .scroll{overflow-x:auto;margin:0 0 18px}.lg-doc table{border-collapse:collapse;width:100%;font-size:14px}
+.lg-doc th{font:10px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--text4);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line2);white-space:nowrap}
+.lg-doc td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}.lg-doc td:first-child{color:var(--text);white-space:nowrap}
+.lg-end{margin-top:46px!important;padding-top:20px;border-top:1px solid var(--line);color:var(--text4);font-size:14px}
+@media(max-width:640px){.lg-toc{columns:1}.lg-doc{padding-top:34px}.lg-nav{gap:14px}.lg-doc .scroll{overflow:visible}.lg-doc table,.lg-doc tbody,.lg-doc tr,.lg-doc td{display:block;width:100%}.lg-doc thead{display:none}.lg-doc tr{padding:16px 0;border-bottom:1px solid var(--line2)}.lg-doc td{border:0;padding:3px 0;white-space:normal}.lg-doc td:first-child{font-weight:700;font-size:15px;white-space:normal}.lg-doc td:nth-child(3){color:var(--text4);font-size:14px}.lg-doc td:nth-child(3)::before{content:'Why we need it: ';color:var(--text3)}}
 </style>
 </head>
 <body>
@@ -248,8 +273,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 </div></section>
 <section class="cta" id="get-started"><div class="wrap"><div class="eyebrow" style="justify-content:center"><span class="dot"></span> THE NEXT LAYER OF COMMUNITY SECURITY</div><h2>Don’t wait for a threat to find you.</h2><p>Give your Telegram community a clearer view of its risks, with 7 days to try it free.</p><a class="btn" href="https://t.me/ImposterGaurd_Bot" target="_blank" rel="noopener">Start your free trial on Telegram ↗</a></div></section>
 </main>
-<footer><div class="wrap foot"><a class="brand" href="#"><span class="brand-mark"></span><span>THE WATCHER</span></a><span>© 2026 THE WATCHER. BUILT TO KEEP COMMUNITIES AWARE.</span><div class="footlinks"><a href="#ecosystem">Ecosystem</a><a href="#platform">Control</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#">Terms of Service</a><a href="#">Privacy Policy</a></div></div>
-<div class="wrap footnote">Detection is automatic and not perfect. The Watcher can miss threats or flag harmless messages. Support: [YOUR SUPPORT USERNAME] on Telegram.</div></footer>
+<footer><div class="wrap foot"><a class="brand" href="#"><span class="brand-mark"></span><span>THE WATCHER</span></a><span>© 2026 THE WATCHER. BUILT TO KEEP COMMUNITIES AWARE.</span><div class="footlinks"><a href="#ecosystem">Ecosystem</a><a href="#platform">Control</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#terms">Terms of Service</a><a href="#privacy">Privacy Policy</a></div></div>
+<div class="wrap footnote">Detection is automatic and not perfect. The Watcher can miss threats or flag harmless messages. Support: <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a>.</div></footer>
 <script>
 const style=document.createElement('style');style.textContent='@media(max-width:650px){.navlinks.mobile-open{display:flex;position:absolute;top:70px;left:0;right:0;z-index:20;background:var(--bg3);padding:22px 24px;flex-direction:column;gap:20px;border-bottom:1px solid var(--line2)}}';document.head.appendChild(style);
 </script>
@@ -283,7 +308,155 @@ const style=document.createElement('style');style.textContent='@media(max-width:
   } catch (e) {}
 })();
 </script>
+<div class="lg" id="legal" hidden role="dialog" aria-modal="true" aria-label="Terms of Service and Privacy Policy">
+<div class="lg-bar"><div class="lg-bar-in"><span class="lg-brand"><span class="lg-mark"></span>THE WATCHER</span>
+<div class="lg-nav"><a href="#terms" data-doc="terms">Terms of Service</a><a href="#privacy" data-doc="privacy">Privacy Policy</a><button type="button" class="lg-close">Close ✕</button></div></div></div>
+<div class="lg-doc" id="legalBody"></div>
+</div>
+<template id="tpl-terms"><div class="lg-kicker">Legal</div><h1>Terms of Service</h1><p class="lg-meta">Last updated: 2 December 2026</p><div class="short"><b>The short version</b>
+<ul>
+<li>The Watcher is an automated tool that helps you moderate your Telegram groups. It is not perfect and it does not replace your own judgement.</li>
+<li>You get a 7-day free trial with no payment details. After that, protection switches off unless you subscribe.</li>
+<li>You pay in Telegram Stars or by card, bank transfer or USSD through Paystack. Payments are mostly non-refundable, with the exceptions in section 7.</li>
+<li>You decide the settings, including settings that delete messages. You are responsible for how you use them.</li>
+<li>Need help? Email <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a>.</li>
+</ul></div><div class="lg-toc"><a href="#" data-goto="t-s1">1. Who we are and what the service is</a><a href="#" data-goto="t-s2">2. Accepting these terms</a><a href="#" data-goto="t-s3">3. Your account</a><a href="#" data-goto="t-s4">4. The free trial</a><a href="#" data-goto="t-s5">5. Plans, prices and payment</a><a href="#" data-goto="t-s6">6. Renewals and cancellation</a><a href="#" data-goto="t-s7">7. Refunds</a><a href="#" data-goto="t-s8">8. What the service does, and what it does not</a><a href="#" data-goto="t-s9">9. Your responsibilities and acceptable use</a><a href="#" data-goto="t-s10">10. Availability and changes to the service</a><a href="#" data-goto="t-s11">11. Suspension and ending your use</a><a href="#" data-goto="t-s12">12. Ownership</a><a href="#" data-goto="t-s13">13. No warranties</a><a href="#" data-goto="t-s14">14. Limits on our liability</a><a href="#" data-goto="t-s15">15. Changes to these terms</a><a href="#" data-goto="t-s16">16. Governing law and disputes</a><a href="#" data-goto="t-s17">17. Contact</a></div><h2 id="t-s1">1. Who we are and what the service is</h2><p>“The Watcher”, “we”, “us” and “our” mean the team behind The Watcher, a security service for Telegram communities. You can reach us at <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a>.</p>
+<p>The service has three parts: a Telegram bot, this website, and the tools we run behind them. Together they help owners of Telegram groups to remove spam and unsafe links, spot accounts and channels that imitate theirs, and receive alerts. “You” means the person or organisation that uses the bot or registers a group with it.</p><h2 id="t-s2">2. Accepting these terms</h2><p>By starting the bot, registering a group, starting a free trial or paying, you agree to these terms and to our <a href="#privacy">Privacy Policy</a>. If you do not agree, do not use the service.</p>
+<p>You must be at least 18 years old, or old enough to make a binding contract where you live. If you use The Watcher for an organisation, you confirm you have the authority to accept these terms for it.</p><h2 id="t-s3">3. Your account</h2><p>Your Telegram account is your identity with The Watcher. We do not use passwords for the bot. Anything done from your Telegram account is treated as done by you, so keep that account secure.</p>
+<p>You may register only groups that you own or administer. You are responsible for the settings you choose for each group, including which links, phrases and behaviours are blocked or deleted.</p><h2 id="t-s4">4. The free trial</h2><p>Every new account gets a free trial of 7 days. We do not ask for payment details to start it. During the trial you can use the features we describe in the bot and on our website, with the limits shown there.</p>
+<p>When the trial ends, protection switches off unless you subscribe to a plan. Your settings stay saved, so you can pick up where you left off when you subscribe.</p><h2 id="t-s5">5. Plans, prices and payment</h2><p>We offer Basic, Standard and Premium plans, billed monthly or yearly. What each plan includes and what it costs are shown in the bot (under “Plans &amp; pricing”) and on our website. We may change prices or plans. A change applies to payments made after we announce it and never reduces what you have already paid for.</p>
+<p>You can pay in two ways:</p>
+<ul>
+<li><b>Telegram Stars,</b> paid inside the bot. Stars are Telegram’s own currency, and Telegram’s terms apply to them. Telegram and app stores may charge their own fees, which are not part of our prices.</li>
+<li><b>Card, bank transfer or USSD</b> through Paystack, on Paystack’s secure page, charged in Nigerian naira. We do not see or store your card or bank details. Paystack’s terms and privacy policy apply to that payment.</li>
+</ul>
+<p>Prices are shown in US dollars. Any local-currency amount is worked out from the rate we set and shown to you before you pay. You are responsible for any taxes that apply to you.</p><h2 id="t-s6">6. Renewals and cancellation</h2><ul>
+<li><b>Auto-renew with Stars (monthly plans).</b> If you choose auto-renew, Telegram charges your Stars again every 30 days until you cancel. You can cancel at any time under “Plans &amp; pricing” in the bot, or in Telegram’s own subscription settings. Your plan stays active until the end of the period you have paid for.</li>
+<li><b>Everything else is a single payment.</b> A yearly plan, a payment by hand, and any Paystack payment cover the period you paid for (30 days or one year) and do not renew automatically.</li>
+<li><b>Reminders.</b> Before a plan you pay for by hand ends, we send you a reminder in the bot. If you do not renew, protection switches off when the period ends.</li>
+</ul><h2 id="t-s7">7. Refunds</h2><p>Because protection starts as soon as you pay, payments are generally <b>not refundable</b> once the paid period has begun. We will refund or correct a payment if:</p>
+<ul>
+<li>you were charged twice, or charged an amount that was not the price shown;</li>
+<li>your payment went through but your plan did not switch on, and we cannot fix it within a reasonable time; or</li>
+<li>the service was largely unavailable to you for an extended period because of a fault on our side.</li>
+</ul>
+<p>To ask, email <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a> within 14 days of the payment, or send /paysupport in the bot. Tell us your Telegram username, the plan, and the time of the payment. Refunds of Telegram Stars are made through Telegram’s refund tools, and refunds of Paystack payments go back to the original payment method. We will tell you the outcome in writing. Nothing here limits any rights you have under the law that cannot be waived.</p><h2 id="t-s8">8. What the service does, and what it does not</h2><p>The Watcher works automatically. It checks messages and accounts using rules, lists and third-party safety data, and it can:</p>
+<ul>
+<li>delete messages and links sent by people who are not admins, depending on the settings you switch on (for example auto-delete, “Block all links”, anti-flood, or new-member lockdown);</li>
+<li>alert you to suspicious links and to accounts or channels that look like the names you protect; and</li>
+<li>search Telegram on a schedule for lookalikes of your protected names (on plans that include scans).</li>
+</ul>
+<p>Please understand the limits:</p>
+<ul>
+<li><b>It is not perfect.</b> It can miss real threats and it can flag or delete harmless messages. You should still review your groups yourself.</li>
+<li><b>It only reports lookalikes.</b> We cannot remove someone else’s channel or account. Use Telegram’s in-app Report button or Telegram’s abuse page for that.</li>
+<li><b>It depends on Telegram.</b> The bot needs the right permissions in your group (such as the right to delete messages), and Telegram can limit or delay searches and messages. If Telegram blocks or changes something, features can stop working for a while.</li>
+<li><b>Group admins are not affected,</b> so it will not delete messages from admins, including anonymous admins.</li>
+</ul><h2 id="t-s9">9. Your responsibilities and acceptable use</h2><p>You agree that you will:</p>
+<ul>
+<li>use The Watcher only for groups you own or administer, and follow Telegram’s terms and all laws that apply to you;</li>
+<li>tell your group members, for example in the group rules, that a moderation bot is used;</li>
+<li>protect only names you have a genuine right to protect, such as your own brand, and not use scans to harass or target other people;</li>
+<li>not use the service to spy on people, harass anyone, or break the law; and</li>
+<li>not attempt to overload, disrupt, reverse-engineer or gain unauthorised access to the service, or resell it without our written permission.</li>
+</ul>
+<p>As you decide how your groups are moderated, you are responsible for those decisions and for having a lawful reason to moderate your members’ messages. We process group data on your instructions, as described in our <a href="#privacy">Privacy Policy</a>.</p><h2 id="t-s10">10. Availability and changes to the service</h2><p>We work to keep the service running, but we do not promise it will always be available or error-free. We may add, change or remove features, run maintenance, or limit how often scans run to keep the service stable and within Telegram’s limits. If we make a change that significantly reduces what a paid plan includes, we will tell you, and section 7 applies.</p><h2 id="t-s11">11. Suspension and ending your use</h2><p>You can stop at any time by removing the bot from your groups, or by asking us to delete your account (see our <a href="#privacy">Privacy Policy</a>). Stopping does not entitle you to a refund except as set out in section 7.</p>
+<p>We may suspend or end your access if you break these terms, abuse the service, put it or other users at risk, or if a payment is reversed or not completed. Where it is reasonable, we will tell you why. If we end your access without fault on your part, we will refund the unused part of your current paid period.</p><h2 id="t-s12">12. Ownership</h2><p>We own the service, including its software, design and brand. These terms do not give you any ownership of them. You keep ownership of the content and lists you give us, such as your group names, protected names, phrases and allowed links, and you let us use them only to run the service for you.</p><h2 id="t-s13">13. No warranties</h2><p>The service is provided “as is” and “as available”. To the fullest extent the law allows, we do not give any warranty that the service will detect every threat, remove every unwanted message, or be uninterrupted or free of errors, and we do not give any implied warranties.</p><h2 id="t-s14">14. Limits on our liability</h2><p>To the fullest extent the law allows:</p>
+<ul>
+<li>we are not liable for indirect or consequential loss, lost profit, lost data, damage to reputation, or harm that follows from a threat we did not detect or a message we wrongly deleted or flagged; and</li>
+<li>our total liability to you for anything arising from the service is limited to the amount you paid us in the 3 months before the event that caused the claim.</li>
+</ul>
+<p>Nothing in these terms excludes or limits liability that cannot be excluded or limited by law, such as liability for fraud or for death or personal injury caused by negligence.</p><h2 id="t-s15">15. Changes to these terms</h2><p>We may update these terms. When we make an important change, we will tell you in the bot or on our website before it takes effect, and we will update the date at the top of this page. If you keep using the service after a change takes effect, you accept the new terms. If you do not agree, you can stop using the service.</p><h2 id="t-s16">16. Governing law and disputes</h2><p>These terms are governed by the laws of the Federal Republic of Nigeria. Please contact us first at <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a> so that we can try to resolve any problem informally. If we cannot, the courts of Lagos State, Nigeria, have jurisdiction, except where the law of your country gives you the right to bring a claim elsewhere.</p><h2 id="t-s17">17. Contact</h2><p>For support, payment problems, refund requests or questions about these terms, email <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a>. In the bot you can also send /paysupport for help with a payment.</p><p class="lg-end">Questions? <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a></p></template>
+<template id="tpl-privacy"><div class="lg-kicker">Legal</div><h1>Privacy Policy</h1><p class="lg-meta">Last updated: 2 December 2026</p><div class="short"><b>The short version</b>
+<ul>
+<li>We collect only what we need to run the bot: your Telegram details, your group and filter settings, and your payments.</li>
+<li>We <b>do not store the content of messages</b> in your groups. We check them as they arrive, and then they are gone from our side.</li>
+<li>We do not sell your data and we do not use it for advertising.</li>
+<li>Our website counts visits <b>without cookies</b> and without storing IP addresses.</li>
+<li>You can ask us to delete your data any time: <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a>.</li>
+</ul></div><div class="lg-toc"><a href="#" data-goto="p-s1">1. Who we are</a><a href="#" data-goto="p-s2">2. What we collect</a><a href="#" data-goto="p-s3">3. How we use information</a><a href="#" data-goto="p-s4">4. Who we share information with</a><a href="#" data-goto="p-s5">5. How long we keep information</a><a href="#" data-goto="p-s6">6. Our website and cookies</a><a href="#" data-goto="p-s7">7. Security</a><a href="#" data-goto="p-s8">8. Your choices and rights</a><a href="#" data-goto="p-s9">9. Children</a><a href="#" data-goto="p-s10">10. Changes to this policy</a><a href="#" data-goto="p-s11">11. Contact</a></div><h2 id="p-s1">1. Who we are</h2><p>“The Watcher”, “we”, “us” and “our” mean the team behind The Watcher, a security service for Telegram communities. This policy explains what personal information we handle, why, and what choices you have. You can contact us at <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a>.</p>
+<p>We act in two roles. For <b>your own account</b> (the person who uses the bot) we decide how the information is used. For <b>people in your groups</b> (your members), we process their information on your instructions to moderate your group, and you decide how your group is moderated.</p><h2 id="p-s2">2. What we collect</h2><div class="scroll"><table>
+<thead><tr><th>What</th><th>Details</th><th>Why we need it</th></tr></thead>
+<tbody>
+<tr><td>Your account</td><td>Your Telegram user ID and username, when you joined, your plan and when it ends, and your settings.</td><td>To run your account and switch features on and off.</td></tr>
+<tr><td>Your groups</td><td>The ID and title of each group you register, and the protected names, banned phrases and allowed links you enter.</td><td>To apply your rules to your groups.</td></tr>
+<tr><td>Your email (optional)</td><td>Your email address, only if you pay by card, bank transfer or USSD.</td><td>Paystack needs it to send your payment receipt.</td></tr>
+<tr><td>Your payments</td><td>Plan, amount, length of period, payment method, date, and the reference or charge ID given by Telegram or Paystack. We do <b>not</b> receive your card or bank details.</td><td>To confirm payments, keep your plan correct, handle refunds and keep accounting records.</td></tr>
+<tr><td>Your group members</td><td>Telegram user IDs, usernames and display names that appear in alerts to you. For new members, the time they joined (kept for 14 days) when a new-member lockdown is on.</td><td>To apply lockdown rules and to tell you who triggered an alert.</td></tr>
+<tr><td>Messages in your groups</td><td>Messages are read as they arrive to look for links, banned phrases, floods and forwards. <b>We do not store message content.</b></td><td>To delete or flag unwanted messages as you have asked.</td></tr>
+<tr><td>Scan results</td><td>The IDs of lookalike accounts or channels we have already reported to you, and when. Your protected names are used as search words on Telegram’s public search.</td><td>To avoid telling you about the same lookalike twice.</td></tr>
+<tr><td>Website visits</td><td>For each visit to our website: the page, the site the visitor came from, the country, and a scrambled visitor code (see section 6).</td><td>To count visitors and see which pages are used.</td></tr>
+<tr><td>Technical records</td><td>Short-term logs of errors and activity, which can include Telegram IDs.</td><td>To keep the service running and fix problems.</td></tr>
+</tbody></table></div><h2 id="p-s3">3. How we use information</h2><ul>
+<li>to provide the service: apply your settings, delete or flag messages, run scans and send alerts;</li>
+<li>to take payments, switch your plan on and off, send reminders, and keep records;</li>
+<li>to give support and respond to your requests;</li>
+<li>to keep the service safe and stop abuse or fraud, and to fix and improve it; and</li>
+<li>to meet our legal duties.</li>
+</ul>
+<p>We rely on the following reasons: to carry out our agreement with you, our legitimate interest in running and securing the service, your consent where we ask for it, and our legal obligations.</p>
+<p>We do not sell personal information, we do not share it for advertising, and we do not make decisions about you that have legal effects using automated profiling. Our bot’s decisions about messages (such as deleting a link) follow the rules you set.</p><h2 id="p-s4">4. Who we share information with</h2><p>We use trusted services to run The Watcher. Each receives only what it needs:</p>
+<ul>
+<li><b>Telegram,</b> the platform the bot runs on, which also handles payments made in Stars.</li>
+<li><b>Paystack,</b> which handles card, bank transfer and USSD payments. It receives your email and the payment details and is responsible for protecting them under its own policy.</li>
+<li><b>Google Safe Browsing</b> (if we have switched it on). We send it the web addresses found in messages so it can say whether they are known to be dangerous. We do not send the rest of the message.</li>
+<li><b>Supabase,</b> which stores the copy of account and payment records that powers our private dashboard, and the website visit counts.</li>
+<li><b>Vercel,</b> which hosts that dashboard and the endpoint that receives website visit counts.</li>
+<li><b>Hosting providers</b> that run our bot and our website.</li>
+</ul>
+<p>We may also share information if the law requires it, to respond to valid legal requests, or to protect people and the service from harm. If we ever sell or reorganise the business, information may move to the new owner, who must honour this policy.</p>
+<p>These services may handle information in countries other than your own. We choose providers that protect information to a reasonable standard.</p><h2 id="p-s5">5. How long we keep information</h2><ul>
+<li><b>New-member join times:</b> deleted automatically after 14 days.</li>
+<li><b>Message content:</b> not stored.</li>
+<li><b>Account, group and settings data:</b> kept while your account is in use. If you ask us to delete your account, or you have stopped using the service, we delete or anonymise it within 90 days.</li>
+<li><b>Payment records:</b> kept for as long as accounting and legal rules require, even after your account is deleted.</li>
+<li><b>Website visit records:</b> kept in an anonymous form for as long as they are useful for statistics.</li>
+<li><b>Technical logs:</b> kept only for as long as needed to run the service and fix problems.</li>
+</ul><h2 id="p-s6">6. Our website and cookies</h2><p>Our website uses <b>no cookies</b> and no advertising or cross-site tracking. To count visitors, it sends one anonymous message each time a page loads. That message contains the page address, the site the visitor came from, and the country (which our host works out from the connection). The visitor’s IP address is combined with browser details and a private secret that changes every month, and turned into a scrambled code that cannot be reversed to find a person. The IP address itself is not stored. We do not count visitors whose browsers have “Do Not Track” turned on, nor automated programs.</p>
+<p>The website’s owners can switch off counting for their own browser, which saves a small marker only in that browser. Visitors to the website are never given one. The website loads fonts from Google Fonts, which may receive the visitor’s IP address to deliver them.</p><h2 id="p-s7">7. Security</h2><p>We take reasonable steps to protect information: secrets are kept out of code and web pages, our dashboard is protected by a password and signed sessions, access to our databases is restricted, and we limit who can see personal information. No system is completely secure, so we cannot promise absolute security. If a breach affects your information, we will tell you and the authorities as the law requires.</p><h2 id="p-s8">8. Your choices and rights</h2><p>You can ask us to:</p>
+<ul>
+<li>tell you what information we hold about you and give you a copy;</li>
+<li>correct information that is wrong;</li>
+<li>delete your information, or limit or stop how we use it;</li>
+<li>send your information to you in a common format; and</li>
+<li>stop using your information where we rely on your consent or on our legitimate interest.</li>
+</ul>
+<p>To use these rights, email <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a> from the address connected to your account, or message us from your Telegram account so that we can confirm it is you. We aim to reply within 30 days. You can also remove the bot from your groups at any time, which stops us reading messages in them.</p>
+<p><b>If you are a member of a group that uses The Watcher,</b> the group’s owner decides how the group is moderated. You can ask the owner about it, or write to us and we will help. If you are in Nigeria, you may also complain to the Nigeria Data Protection Commission. If you live elsewhere, you may complain to your local data protection authority.</p><h2 id="p-s9">9. Children</h2><p>The Watcher is meant for adults who run communities. We do not knowingly collect information from anyone under 18 for their own account. If you think a child has given us information, tell us and we will delete it.</p><h2 id="p-s10">10. Changes to this policy</h2><p>We may update this policy. When we make an important change, we will tell you in the bot or on our website, and we will update the date at the top. Using the service after the change means you accept the update.</p><h2 id="p-s11">11. Contact</h2><p>Questions or requests about privacy: <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a>.</p><p class="lg-end">Questions? <a href="mailto:watcherlabss@gmail.com">watcherlabss@gmail.com</a></p></template>
+<script>
+(function () {
+  var layer = document.getElementById('legal'), body = document.getElementById('legalBody'), pageTitle = document.title;
+  var titles = { terms: 'Terms of Service', privacy: 'Privacy Policy' };
+  function others() { return [].filter.call(document.body.children, function (el) { return el !== layer && el.tagName !== 'TEMPLATE' && el.tagName !== 'SCRIPT'; }); }
+  function open(which) {
+    body.innerHTML = ''; body.appendChild(document.getElementById('tpl-' + which).content.cloneNode(true));
+    layer.querySelectorAll('[data-doc]').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-doc') === which); });
+    layer.hidden = false; layer.scrollTop = 0; document.documentElement.classList.add('lg-open');
+    others().forEach(function (el) { el.setAttribute('inert', ''); });
+    document.title = titles[which] + ' · The Watcher';
+    layer.querySelector('.lg-close').focus({ preventScroll: true });
+  }
+  function hide() {
+    layer.hidden = true; document.documentElement.classList.remove('lg-open');
+    others().forEach(function (el) { el.removeAttribute('inert'); }); document.title = pageTitle;
+  }
+  function route() {
+    var h = location.hash.replace('#', '');
+    if (h === 'terms' || h === 'privacy') open(h); else if (!layer.hidden) hide();
+  }
+  function closeToPage() { history.pushState(null, '', location.pathname + location.search); hide(); }
+  layer.addEventListener('click', function (e) {
+    var g = e.target.closest('[data-goto]');
+    if (g) { e.preventDefault(); var t = layer.querySelector('#' + g.getAttribute('data-goto')); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+    if (e.target.closest('.lg-close')) { e.preventDefault(); closeToPage(); }
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !layer.hidden) closeToPage(); });
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script>
 </body>
 </html>
+
 
 
